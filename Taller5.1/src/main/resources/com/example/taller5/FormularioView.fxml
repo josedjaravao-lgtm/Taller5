@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.taller5.Controller.ViewClientsControler"
+            prefHeight="400.0" prefWidth="600.0">
+    <VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="800.0" spacing="15.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+        </padding>
+
+        <VBox prefHeight="414.0" prefWidth="760.0" spacing="15" style="-fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);">
+            <padding>
+                <Insets bottom="30" left="30" right="30" top="30" />
+            </padding>
+
+            <TableView fx:id="clientTable" prefHeight="298.0" prefWidth="730.0">
+                <columns>
+                    <TableColumn fx:id="nameColumn" prefWidth="150.0" text="Nombre" />
+                    <TableColumn fx:id="idColumn" prefWidth="117.60003662109375" text="Documento (ID)" />
+                    <TableColumn fx:id="ageColumn" prefWidth="54.4000244140625" text="Edad" />
+                    <TableColumn fx:id="mailColumn" prefWidth="84.79998779296875" text="Correo" />
+                    <TableColumn fx:id="phoneColumn" prefWidth="153.59994506835938" text="Teléfono" />
+                </columns>
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                </columnResizePolicy>
+            </TableView>
+
+        </VBox>
+        <Button text="Eliminar Producto" onAction="#onEliminar"
+                style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 20; -fx-cursor: hand; -fx-background-radius: 5;">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+    </VBox>
+</AnchorPane>
